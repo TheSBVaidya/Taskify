@@ -1,0 +1,66 @@
+# ===============================
+# Android Studio / IntelliJ IDEA
+# ===============================
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# ===============================
+# Local configuration
+# ===============================
+local.properties
+
+# ===============================
+# Gradle
+# ===============================
+.gradle/
+
+# ===============================
+# Build output
+# ===============================
+/build/
+/app/build/
+
+# ===============================
+# Native build & profiling
+# ===============================
+.externalNativeBuild/
+.cxx/
+captures/
+
+# ===============================
+# APK / AAB files
+# ===============================
+*.apk
+*.aab
+
+# ===============================
+# Keystore files (SECURITY)
+# ===============================
+*.jks
+*.keystore
+
+# ===============================
+# Logs & temp files
+# ===============================
+*.log
+*.tmp
+*.bak
+
+# ===============================
+# OS-specific
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Misc
+# ===============================
+out/
